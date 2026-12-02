@@ -1,0 +1,180 @@
+{
+  "definitions": {
+    "failed_login": "loginattempts >= 2 (MyBB sets the counter to 1 on a successful login, so only values >= 2 record failures since the last success)",
+    "market_signal": "positive reputation OR contact/payment entity in public signature OR populated socialsites OR custom upgraded group (usergroup 8, 9, 10)",
+    "banned": "usergroup 7 (MyBB built-in Banned group)"
+  },
+  "component_counts": {
+    "positive_reputation": 7987,
+    "advertised_contact": 1428,
+    "crypto_in_signature": 37,
+    "upgraded_group": 6210,
+    "banned": 19944,
+    "market_signal_any": 9021
+  },
+  "segments": {
+    "market_signal": {
+      "n": 7881,
+      "pct_of_all": 2.43,
+      "twofa_pct": 5.51,
+      "privacy_email_pct": 35.38,
+      "mainstream_email_pct": 53.09,
+      "hide_email_pct": 27.5,
+      "loopback_pct": 90.15,
+      "failed_login_pct": 11.5,
+      "median_posts": 2.0,
+      "mean_posts": 25.53,
+      "share_of_posts_pct": 25.0,
+      "mean_pms": 0.549
+    },
+    "market_signal_banned": {
+      "n": 1140,
+      "pct_of_all": 0.35,
+      "twofa_pct": 4.82,
+      "privacy_email_pct": 34.47,
+      "mainstream_email_pct": 51.32,
+      "hide_email_pct": 22.37,
+      "loopback_pct": 81.75,
+      "failed_login_pct": 13.42,
+      "median_posts": 2.0,
+      "mean_posts": 27.07,
+      "share_of_posts_pct": 3.8,
+      "mean_pms": 0.201
+    },
+    "no_signal_banned": {
+      "n": 18804,
+      "pct_of_all": 5.8,
+      "twofa_pct": 0.38,
+      "privacy_email_pct": 34.55,
+      "mainstream_email_pct": 52.33,
+      "hide_email_pct": 16.18,
+      "loopback_pct": 79.32,
+      "failed_login_pct": 9.39,
+      "median_posts": 0.0,
+      "mean_posts": 4.45,
+      "share_of_posts_pct": 10.4,
+      "mean_pms": 0.007
+    },
+    "no_signal_active": {
+      "n": 115519,
+      "pct_of_all": 35.66,
+      "twofa_pct": 0.61,
+      "privacy_email_pct": 17.78,
+      "mainstream_email_pct": 76.02,
+      "hide_email_pct": 17.64,
+      "loopback_pct": 82.98,
+      "failed_login_pct": 10.31,
+      "median_posts": 2.0,
+      "mean_posts": 4.24,
+      "share_of_posts_pct": 60.8,
+      "mean_pms": 0.015
+    },
+    "no_signal_lurker": {
+      "n": 180642,
+      "pct_of_all": 55.76,
+      "twofa_pct": 0.34,
+      "privacy_email_pct": 13.81,
+      "mainstream_email_pct": 79.74,
+      "hide_email_pct": 17.57,
+      "loopback_pct": 73.7,
+      "failed_login_pct": 7.95,
+      "median_posts": 0.0,
+      "mean_posts": 0.0,
+      "share_of_posts_pct": 0.0,
+      "mean_pms": 0.001
+    }
+  },
+  "all": {
+    "n": 323986,
+    "pct_of_all": 100.0,
+    "twofa_pct": 0.58,
+    "privacy_email_pct": 17.03,
+    "mainstream_email_pct": 76.08,
+    "hide_email_pct": 17.77,
+    "loopback_pct": 77.76,
+    "failed_login_pct": 8.98,
+    "median_posts": 0.0,
+    "mean_posts": 2.49,
+    "share_of_posts_pct": 100.0,
+    "mean_pms": 0.021
+  },
+  "within_market_signal": {
+    "advertised_contact": {
+      "n": 1116,
+      "pct_of_all": 0.34,
+      "twofa_pct": 12.63,
+      "privacy_email_pct": 36.83,
+      "mainstream_email_pct": 44.89,
+      "hide_email_pct": 44.27,
+      "loopback_pct": 88.71,
+      "failed_login_pct": 13.89,
+      "median_posts": 8.0,
+      "mean_posts": 52.62,
+      "share_of_posts_pct": 7.3,
+      "mean_pms": 1.985
+    },
+    "no_advertised_contact": {
+      "n": 6765,
+      "pct_of_all": 2.09,
+      "twofa_pct": 4.33,
+      "privacy_email_pct": 35.14,
+      "mainstream_email_pct": 54.44,
+      "hide_email_pct": 24.73,
+      "loopback_pct": 90.39,
+      "failed_login_pct": 11.1,
+      "median_posts": 2.0,
+      "mean_posts": 21.06,
+      "share_of_posts_pct": 17.7,
+      "mean_pms": 0.313
+    }
+  },
+  "mid_tier_matched": {
+    "market_signal": {
+      "n": 1863,
+      "pct_of_all": 0.58,
+      "twofa_pct": 8.7,
+      "privacy_email_pct": 39.02,
+      "mainstream_email_pct": 47.56,
+      "hide_email_pct": 36.18,
+      "loopback_pct": 94.31,
+      "failed_login_pct": 12.29,
+      "median_posts": 23.0,
+      "mean_posts": 30.52,
+      "share_of_posts_pct": 7.1,
+      "mean_pms": 0.622
+    },
+    "no_signal": {
+      "n": 11211,
+      "pct_of_all": 3.46,
+      "twofa_pct": 1.38,
+      "privacy_email_pct": 24.21,
+      "mainstream_email_pct": 66.6,
+      "hide_email_pct": 24.58,
+      "loopback_pct": 87.49,
+      "failed_login_pct": 10.19,
+      "median_posts": 14.0,
+      "mean_posts": 17.37,
+      "share_of_posts_pct": 24.2,
+      "mean_pms": 0.054
+    }
+  },
+  "failed_logins": {
+    "failed_since_last_success": 29100,
+    "failed_since_last_success_pct": 8.98,
+    "four_plus_failures": 5318,
+    "four_plus_failures_pct": 1.64,
+    "never_logged_in_after_registration": 129273,
+    "never_logged_in_pct": 39.9,
+    "loopback_failed_pct": 10.5,
+    "geo_failed_pct": 3.67
+  },
+  "birthday": {
+    "users": 836,
+    "with_year": 780,
+    "median_age_2026": 27.0
+  },
+  "regdate_range": [
+    "2023-05-30 22:29:03",
+    "2025-08-11 23:07:02"
+  ]
+}

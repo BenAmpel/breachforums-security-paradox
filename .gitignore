@@ -1,0 +1,11 @@
+# Leaked data and anything derived from user rows must never be committed.
+*.parquet
+*.sql
+*.7z
+*.csv
+data/
+extracted_data/
+api.txt
+*.mmdb
+__pycache__/
+.pytest_cache/
